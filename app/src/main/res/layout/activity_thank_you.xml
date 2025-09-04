@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/k"
+    android:gravity="center" android:orientation="vertical" >
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/thankyou"
+        android:layout_marginBottom="300dp"
+        android:paddingBottom="10dp"/>
+
+    <TextView
+        android:text="Thank you for voting!"
+        android:textSize="40sp"
+        android:textColor="@color/k2"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+</LinearLayout>
